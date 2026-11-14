@@ -1,3 +1,1 @@
-# Diego Véliz
-
-[View résumé (PDF)](resume.pdf) · [Download PDF](resume.pdf?raw=true)
+![Diego Véliz's résumé](resume.png)
