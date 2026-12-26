@@ -54,7 +54,7 @@ Licenciado en Economía y estudiante de Ingeniería Comercial, orientado al aná
 
 - Desarrollé un monitor de noticias, eventos clínicos y decisiones regulatorias para seguir eventos de empresas.
 
-- Envía alertas por Telegram con resumen del evento, impacto y enlace a la fuente (SEC, FDA).
+- Configuré alertas por Telegram con resumen del evento, impacto y enlace a la fuente (SEC, FDA).
 
 ## Certificaciones y formación complementaria
 
