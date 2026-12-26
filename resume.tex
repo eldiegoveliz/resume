@@ -6,7 +6,10 @@
 \usepackage{geometry}
 \usepackage{enumitem}
 \usepackage{titlesec}
+\usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
+\definecolor{linkblue}{RGB}{40,70,140}
+\newcommand{\projlink}[2]{\quad\textit{\href{#1}{\color{linkblue}#2}}}
 
 \geometry{left=0.6in, right=0.6in, top=0.5in, bottom=0.5in}
 
@@ -84,15 +87,16 @@ y herramientas para analizar carteras y riesgos.
 
 \section{Research financiero y proyectos}
 \textbf{Modelos de valoración y tesis de inversión}
+\projlink{https://diegoveliz.xyz/articulos/}{diegoveliz.xyz/articulos}
 \begin{itemize}
 	\item Elaboré modelos de valoración para empresas biotech, 
 		industriales y tecnológicas, incorporando proyecciones, escenarios 
-		y análisis de sensibilidad. Publicados en 
-		\underline{\href{https://diegoveliz.xyz}{diegoveliz.xyz}}.
+		y análisis de sensibilidad.
 \end{itemize}
 
 \vspace{2pt}
 \textbf{Optimizador de carteras long/short y pair trading}
+\projlink{https://github.com/eldiegoveliz/biotech-hf-calculator}{github.com/eldiegoveliz/biotech-hf-calculator}
 \begin{itemize}
 	\item Desarrollé un optimizador long/short para construir 
 		carteras y evaluar su desempeño fuera de muestra.
@@ -102,6 +106,7 @@ y herramientas para analizar carteras y riesgos.
 
 \vspace{2pt}
 \textbf{Monitoreo de mercados y catalizadores biotech}
+\projlink{https://github.com/eldiegoveliz/Company-Watch}{github.com/eldiegoveliz/Company-Watch}
 \begin{itemize}
 	\item Desarrollé un monitor de noticias, eventos clínicos y decisiones regulatorias
 		para seguir eventos de empresas.
